@@ -114,3 +114,8 @@ The judges can contact us for:
 * a live video call with the system running,
 * remote access to a running Track daemon with the Dolly GO card,
 * the trace files (CSV) of the runs shown in the video.
+
+## Support
+
+Questions, bug reports and verification requests: **metehan@sonixpace.com**, or open an issue
+in this repository.
