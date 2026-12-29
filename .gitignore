@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.csv
+*.png
+*.log
+calib_raw.json
+sdk_guide.txt
+# abandoned standalone web page (replaced by the Track GUI card)
+follow/ui.py
+follow/ui.html
+# private drafts
+SUBMISSION.md

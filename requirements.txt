@@ -1,0 +1,3 @@
+edelkrone>=0.1.6      # edelkrone Python SDK (Bluetooth LE, uses bleak)
+websockets>=12        # follow.run live --source track
+matplotlib>=3.8       # optional: --plot

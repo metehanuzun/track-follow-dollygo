@@ -1,0 +1,6 @@
+{
+  "max_rate_dps": 170.0,
+  "sign": -1,
+  "min_cmd": 0.01,
+  "camera_side": 1
+}
